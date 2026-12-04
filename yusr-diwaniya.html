@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ديوانية ومهيلة يسر – المدينة المنورة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#e9ecea; --surface:#f8f9f7; --ink:#1b2b27; --muted:#55645f; --line:#cbd2ce;
+  --green:#245447; --red:#a23a31; --on-green:#ffffff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#101a17; --surface:#182621; --ink:#e8eee9; --muted:#9db0a8; --line:#2b3d37;
+    --green:#4aa58b; --red:#d4665c; --on-green:#07201a;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#101a17; --surface:#182621; --ink:#e8eee9; --muted:#9db0a8; --line:#2b3d37;
+  --green:#4aa58b; --red:#d4665c; --on-green:#07201a;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.8;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+/* حزام السدو: العنصر المميز الوحيد */
+.sadu{height:20px;background-color:var(--green);
+  background-image:
+   linear-gradient(135deg,var(--red) 25%,transparent 25%),
+   linear-gradient(225deg,var(--red) 25%,transparent 25%),
+   linear-gradient(315deg,var(--red) 25%,transparent 25%),
+   linear-gradient(45deg,var(--red) 25%,transparent 25%);
+  background-size:20px 20px;
+  background-position:-10px 0,-10px 0,0 0,0 0}
+header{padding:16px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.name{font-weight:800;font-size:21px;line-height:1.3}
+.name small{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;font-weight:800;text-decoration:none;font-size:17px;border:2px solid transparent}
+.btn-main{background:var(--green);color:var(--on-green)}
+.btn-line{border-color:var(--green);color:var(--ink)}
+.hero{padding:38px 0 26px}
+.hero h1{font-size:clamp(32px,8.5vw,50px);line-height:1.2;margin:0 0 14px;font-weight:800;max-width:12em}
+.hero p{margin:0 0 22px;color:var(--muted);max-width:30em;font-size:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:28px 0 0;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface);border-radius:8px}
+.facts li{padding:14px 12px;text-align:center;border-inline-start:1px solid var(--line);font-size:14px;color:var(--muted);line-height:1.4}
+.facts li:first-child{border-inline-start:0}
+.facts b{display:block;font-size:30px;color:var(--ink);line-height:1.2}
+section{padding:28px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 14px;line-height:1.3}
+.points{margin:0;padding:0;list-style:none}
+.points li{padding:14px 0;border-bottom:1px solid var(--line)}
+.points li:last-child{border-bottom:0}
+.points b{display:block;font-size:19px}
+.points span{color:var(--muted);font-size:15px}
+.note{color:var(--muted);margin:0 0 16px}
+address{font-style:normal;margin-bottom:16px}
+footer{padding:22px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.bar{display:none}
+@media (max-width:560px){
+  header .btn{display:none}
+  .bar{display:block;position:fixed;inset:auto 0 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+  .bar .btn{width:100%}
+  body{padding-bottom:84px}
+}
+</style>
+</head>
+<body>
+<div class="sadu" aria-hidden="true"></div>
+<header>
+  <div class="wrap">
+    <div class="name">ديوانية يسر<small>ومهيلة – المدينة المنورة</small></div>
+    <a class="btn btn-main" href="tel:+966558764950">اتصل الآن</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>ديوانية هادئة، بدون موسيقى، وقهوتك على أصولها</h1>
+    <p>مكان نظيف ومريح للجلسة مع الأهل والأصدقاء. قهوة سعودية وشاي، وجلسات مستقلة تحتفظ بخصوصيتك.</p>
+    <div class="actions">
+      <a class="btn btn-main" href="tel:+966558764950">اتصل: <bdi dir="ltr" style="unicode-bidi:isolate">055 876 4950</bdi></a>
+      <a class="btn btn-line" href="https://maps.google.com/?cid=2909841224944173604">افتح الموقع في الخريطة</a>
+    </div>
+    <ul class="facts">
+      <li><b>12</b>جلسة، منها جلسة كبيرة</li>
+      <li><b>4.7</b>تقييم خرائط قوقل</li>
+      <li><b>55+</b>تقييم من الزبائن</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>وش يميز المكان</h2>
+    <ul class="points">
+      <li><b>هدوء كامل</b><span>بدون موسيقى، وجلسات منعزلة تناسب الحديث الهادئ</span></li>
+      <li><b>تلفزيون لكل جلسة</b><span>كل جلسة لها شاشتها الخاصة</span></li>
+      <li><b>قهوة سعودية وشاي</b><span>القهوة بالهيل، ومناسبة لكبار السن</span></li>
+      <li><b>نظافة وتكييف ممتاز</b><span>مكان مرتب ونظيف، وتبريد قوي في الصيف</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>ساعات العمل</h2>
+    <p class="note">اتصل علينا لتعرف أوقات الدوام وتحجز جلستك.</p>
+    <a class="btn btn-main" href="tel:+966558764950">اتصل للاستفسار</a>
+  </section>
+
+  <section>
+    <h2>موقعنا</h2>
+    <address>شارع سنان بن صيفي الأنصاري، حي أبو كبير، المدينة المنورة</address>
+    <div class="actions">
+      <a class="btn btn-main" href="tel:+966558764950">اتصل بالديوانية</a>
+      <a class="btn btn-line" href="https://maps.google.com/?cid=2909841224944173604">الاتجاهات</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">تصميم نموذجي مبدئي للعرض على صاحب الديوانية. الشعار والصور والقائمة وساعات العمل تُضاف بعد الاتفاق.</div>
+</footer>
+
+<div class="bar"><a class="btn btn-main" href="tel:+966558764950">اتصل بالديوانية</a></div>
+</body>
+</html>
